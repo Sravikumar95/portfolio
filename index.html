@@ -102,7 +102,7 @@
             I have deep practical experience working with <strong>Node.js, Express, and MySQL</strong>, implementing JWT-based authentication, transaction handling, and role-based access control. In addition to web engineering, I work with <strong>Python, C++, and Data Structures &amp; Algorithms</strong> for efficient problem-solving.
           </p>
           <p>
-            Bridging hardware and software, I am also engaged in academic microwave sensor research (CSpRR simulation in CST Studio) and data reporting with Power BI and Tableau. I actively contribute as a <strong>Technical Member at the IETE Students Forum (ISF)</strong>.
+            Bridging software, data, and hardware, I also built an interactive <strong>machine learning classification demo</strong> in Python/Streamlit, work with <strong>Excel and Tableau</strong> for reporting and dashboards, and contribute as a <strong>Technical Member at the IETE Students' Forum (ISF)</strong>.
           </p>
           <div class="about-actions">
             <a href="assets/Sanapala_Ravi_Kumar_Resume.pdf" target="_blank" class="btn btn-outline">
@@ -118,12 +118,12 @@
             <span class="stat-label">Graduation Year (SVNIT Surat)</span>
           </div>
           <div class="stat-card">
-            <span class="stat-number">98.03%</span>
+            <span class="stat-number">98.03%ile</span>
             <span class="stat-label">JEE Mains Percentile</span>
           </div>
           <div class="stat-card">
             <span class="stat-number">5+</span>
-            <span class="stat-label">Full-Stack &amp; Core Tech Stacks</span>
+            <span class="stat-label">Full-Stack, ML &amp; Academic Projects</span>
           </div>
           <div class="stat-card">
             <span class="stat-number">IETE</span>
@@ -160,14 +160,15 @@
         <div class="skill-category-card">
           <div class="category-header">
             <span class="category-icon">🌐</span>
-            <h4>Web &amp; Backend Technologies</h4>
+            <h4>Web, Backend &amp; Apps</h4>
           </div>
           <div class="skills-tag-list">
+            <span>HTML5 &amp; CSS3</span>
             <span>Node.js</span>
             <span>Express.js</span>
             <span>REST APIs</span>
-            <span>HTML5 &amp; CSS3</span>
-            <span>JWT Auth</span> 
+            <span>JWT Auth</span>
+            <span>Streamlit</span>
           </div>
         </div>
 
@@ -175,15 +176,17 @@
         <div class="skill-category-card">
           <div class="category-header">
             <span class="category-icon">🗄️</span>
-            <h4>Databases &amp; BI Tools</h4>
+            <h4>Databases, Data &amp; BI</h4>
           </div>
           <div class="skills-tag-list">
             <span>MySQL</span>
             <span>Database Design</span>
             <span>Normalized Schemas</span>
             <span>Microsoft Excel</span>
-            <span>Power BI</span>
             <span>Tableau</span>
+            <span>Pandas</span>
+            <span>NumPy</span>
+            <span>scikit-learn</span>
           </div>
         </div>
 
@@ -211,10 +214,10 @@
             <h4>Soft Skills &amp; Spoken Languages</h4>
           </div>
           <div class="skills-tag-list">
+            <span>Leadership</span>
+            <span>Team Building</span>
             <span>Problem Solving</span>
-            <span>Team Leadership</span>
             <span>Communication</span>
-            <span>Social Skills</span>
             <span>English (Professional)</span>
             <span>Telugu (Native)</span>
             <span>Hindi (Proficient)</span>
@@ -231,8 +234,43 @@
       </div>
 
       <div class="projects-grid">
+
+        <!-- FEATURED PROJECT: Transaction Risk Classifier (ML Demo) -->
+        <div class="card project-card featured-wide">
+          <div class="card-img-wrapper">
+            <img src="assets/images/transaction-risk-classifier.svg" onerror="this.onerror=null; this.src='assets/images/project-placeholder.svg';" alt="Transaction Risk Classifier Streamlit ML Dashboard" class="card-img"/>
+            <span class="badge-status">Live ML Demo</span>
+          </div>
+          <div class="card-body">
+            <div class="card-top">
+              <h4>Transaction Risk Classifier &ndash; ML Dashboard</h4>
+              <span class="project-timeline">Live</span>
+            </div>
+            <p>
+              An interactive Streamlit learning demo that scores synthetic payment-like records (~3% elevated-risk rate, 6,000 default rows, 7 features) using scikit-learn pipelines. Compares Logistic Regression and Random Forest on stratified splits with imbalanced-class metrics (Precision, Recall, F1, Average Precision vs. no-skill baseline, Confusion Matrix, and 5-seed stability check), plus single-example score comparisons against training medians. <em>Synthetic educational demo only &mdash; not for real payment decisions.</em>
+            </p>
+            <div class="tags">
+              <span>Python</span>
+              <span>Streamlit</span>
+              <span>scikit-learn</span>
+              <span>Pandas</span>
+              <span>NumPy</span>
+              <span>ML Classification</span>
+            </div>
+            <div class="card-links">
+              <a href="https://transaction-risk-classifier-demo.streamlit.app/" target="_blank" rel="noopener noreferrer" class="link-btn link-btn-live">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                <span>Live Demo &rarr;</span>
+              </a>
+              <a href="https://github.com/Sravikumar95/transaction-risk-classifier-demo" target="_blank" rel="noopener noreferrer" class="link-btn">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                <span>GitHub Repository &rarr;</span>
+              </a>
+            </div>
+          </div>
+        </div>
         
-        <!-- PROJECT 1: Personal Finance Tracker API -->
+        <!-- PROJECT 2: Personal Finance Tracker API -->
         <div class="card project-card">
           <div class="card-img-wrapper">
             <img src="assets/images/finance-tracker.png" onerror="this.onerror=null; this.src='assets/images/project-placeholder.svg';" alt="Personal Finance Tracker API Mockup" class="card-img"/>
@@ -241,21 +279,21 @@
           <div class="card-body">
             <div class="card-top">
               <h4>Personal Finance Tracker API</h4>
-              <span class="project-timeline">Ongoing</span>
+              <span class="project-timeline">Completed</span>
             </div>
             <p>
-              A RESTful personal finance tracker API built with Node.js, Express, and MySQL featuring JWT auth, bcrypt password hashing, and rate limiting. Implemented atomic fund transfers using database transactions with row-level locking (SELECT ... FOR UPDATE) verifying zero balance drift under 40 parallel transfers. Features SQL window analytics (LAG, RANK) and Z-score outlier detection over 55,000+ transactions, optimizing queries down to 10 ms.
+              Built a RESTful personal finance tracker API in Node.js/Express and MySQL with JWT authentication, bcrypt password hashing, rate limiting, and per-user data isolation across accounts, categories, transactions, and budgets. Implemented atomic fund transfers with row-level locking (SELECT ... FOR UPDATE), verifying zero balance drift under 40 parallel transfers. Developed SQL window-function analytics (LAG, RANK, running balance) on 55,000+ seeded transactions, cutting a monthly report query from ~47 ms to 10 ms via a date index (EXPLAIN ANALYZE).
             </p>
             <div class="tags">
               <span>Node.js</span>
               <span>Express</span>
               <span>MySQL</span>
               <span>JWT</span>
-              <span>Bcrypt</span>
+              <span>SQL Analytics</span>
               <span>Postman</span>
             </div>
             <div class="card-links">
-              <a href="https://github.com/Sravikumar95" target="_blank" rel="noopener noreferrer" class="link-btn">
+              <a href="https://github.com/Sravikumar95/finance_tracker_api" target="_blank" rel="noopener noreferrer" class="link-btn">
                 <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
                 <span>GitHub Repository &rarr;</span>
               </a>
@@ -263,7 +301,7 @@
           </div>
         </div>
 
-        <!-- PROJECT 2: Appointy Doctor Booking Platform -->
+        <!-- PROJECT 3: Appointy Doctor Booking Platform -->
         <div class="card project-card">
           <div class="card-img-wrapper">
             <img src="assets/images/appointy-doctor-booking.png" onerror="this.onerror=null; this.src='assets/images/project-placeholder.svg';" alt="Appointy Doctor Appointment Booking Platform" class="card-img"/>
@@ -275,7 +313,7 @@
               <span class="project-timeline">Completed</span>
             </div>
             <p>
-              Engineered a full-stack doctor appointment booking platform with distinct patient, doctor, and admin portals. Built with Role-Based Access Control (RBAC), JWT authentication, and bcrypt encryption. Integrated Multer for doctor profile uploads, fee calculation, mock payment processing, and comprehensive Postman test coverage.
+              Engineered a full-stack doctor appointment booking platform with distinct patient, doctor, and admin roles, implementing JWT-based authentication and bcrypt password hashing for secure access control. Designed a RESTful API in Node.js/Express with role-based access control (RBAC) backed by a normalized MySQL schema, integrated Multer for doctor profile photo uploads, fee-display and mock payment step, and tested all endpoints with Postman.
             </p>
             <div class="tags">
               <span>Node.js</span>
@@ -286,7 +324,7 @@
               <span>RBAC</span>
             </div>
             <div class="card-links">
-              <a href="https://github.com/Sravikumar95" target="_blank" rel="noopener noreferrer" class="link-btn">
+              <a href="https://github.com/Sravikumar95/appointy" target="_blank" rel="noopener noreferrer" class="link-btn">
                 <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
                 <span>GitHub Repository &rarr;</span>
               </a>
@@ -294,7 +332,40 @@
           </div>
         </div>
 
-        <!-- PROJECT 3: CSpRR Sensor Simulation -->
+        <!-- PROJECT 4: Developer Portfolio -->
+        <div class="card project-card">
+          <div class="card-img-wrapper">
+            <img src="assets/images/portfolio-showcase.png" onerror="this.onerror=null; this.src='assets/images/project-placeholder.svg';" alt="Developer Portfolio Website Showcase" class="card-img"/>
+            <span class="badge-status">Frontend</span>
+          </div>
+          <div class="card-body">
+            <div class="card-top">
+              <h4>Personal Developer Portfolio Website</h4>
+              <span class="project-timeline">Live</span>
+            </div>
+            <p>
+              Designed and developed a responsive personal portfolio site from scratch using HTML, CSS, and JavaScript to showcase education, certifications, skills, and project work. Built modular, reusable sections with a consistent design system, scrollspy navigation, mobile drawer menu, and resume integration. Deployed live on Netlify with source maintained on GitHub.
+            </p>
+            <div class="tags">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+              <span>Netlify</span>
+            </div>
+            <div class="card-links">
+              <a href="https://sanapala-ravi-28.netlify.app/" target="_blank" rel="noopener noreferrer" class="link-btn link-btn-live">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                <span>Live Demo &rarr;</span>
+              </a>
+              <a href="https://github.com/Sravikumar95/portfolio" target="_blank" rel="noopener noreferrer" class="link-btn">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                <span>GitHub &rarr;</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- PROJECT 5: CSpRR Sensor Simulation -->
         <div class="card project-card">
           <div class="card-img-wrapper">
             <img src="assets/images/csprr-sensor-simulation.png" onerror="this.onerror=null; this.src='assets/images/project-placeholder.svg';" alt="CSpRR Microwave Sensor Simulation" class="card-img"/>
@@ -315,42 +386,7 @@
               <span>Simulation</span>
             </div>
             <div class="card-links">
-              <a href="https://github.com/Sravikumar95" target="_blank" rel="noopener noreferrer" class="link-btn">
-                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-                <span>GitHub Repository &rarr;</span>
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <!-- PROJECT 4: Developer Portfolio -->
-        <div class="card project-card">
-          <div class="card-img-wrapper">
-            <img src="assets/images/portfolio-showcase.png" onerror="this.onerror=null; this.src='assets/images/project-placeholder.svg';" alt="Developer Portfolio Website Showcase" class="card-img"/>
-            <span class="badge-status">Frontend</span>
-          </div>
-          <div class="card-body">
-            <div class="card-top">
-              <h4>Personal Developer Portfolio Website</h4>
-              <span class="project-timeline">Live</span>
-            </div>
-            <p>
-              Designed and coded a fast, fully responsive portfolio website from scratch using vanilla HTML5, CSS3, and JavaScript. Features custom CSS variable theming, dynamic scrollspy navigation, Intersection Observer smooth transitions, mobile drawer navigation, and direct resume integration.
-            </p>
-            <div class="tags">
-              <span>HTML5</span>
-              <span>CSS3</span>
-              <span>JavaScript</span>
-              <span>Responsive UI</span>
-            </div>
-            <div class="card-links">
-              <a href="#hero" class="link-btn">
-                <span>View Live Demo &uarr;</span>
-              </a>
-              <a href="https://github.com/Sravikumar95" target="_blank" rel="noopener noreferrer" class="link-btn">
-                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-                <span>GitHub &rarr;</span>
-              </a>
+              <span class="project-meta-note">Academic Research Project &bull; SVNIT Surat</span>
             </div>
           </div>
         </div>
@@ -423,7 +459,7 @@
             <img src="assets/images/udemy-logo.png" alt="Udemy" class="cert-logo"/>
           </div>
           <div class="cert-info">
-            <h4>The Complete 2024 Full Stack Web Development Bootcamp</h4>
+            <h4>The Complete Full Stack Web Development Bootcamp</h4>
             <p class="cert-issuer">Udemy &mdash; Dr. Angela Yu</p>
             <p class="cert-desc">Full-stack web development program covering HTML5, CSS3, JavaScript, Node.js, Express.js, React, PostgreSQL, REST APIs, Git, and deployment.</p>
           </div>
@@ -477,7 +513,7 @@
           </div>
           <div class="cert-right">
             <span class="cert-badge">Leadership</span>
-            <span class="cert-status">Present</span>
+            <span class="cert-status">2026</span>
           </div>
         </div>
       </div>
