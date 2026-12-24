@@ -535,19 +535,22 @@ h3::before {
 
 .project-card.featured-wide {
   grid-column: span 2;
-  display: grid;
-  grid-template-columns: 1.15fr 1fr;
-  align-items: stretch;
+  display: flex;
+  flex-direction: column;
 }
 
 .project-card.featured-wide .card-img-wrapper {
-  height: 100%;
-  min-height: 280px;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #070d1a;
 }
 
 .project-card.featured-wide .card-img {
-  border-bottom: none;
-  border-right: 1px solid var(--border);
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-right: none;
+  border-bottom: 1px solid var(--border);
 }
 
 .project-card:hover {
@@ -1067,18 +1070,6 @@ footer {
 
   .project-card.featured-wide {
     grid-column: span 1;
-    display: flex;
-    flex-direction: column;
-  }
-
-  .project-card.featured-wide .card-img-wrapper {
-    height: auto;
-    min-height: 0;
-  }
-
-  .project-card.featured-wide .card-img {
-    border-right: none;
-    border-bottom: 1px solid var(--border);
   }
 
   .contact-cards-grid {
