@@ -746,18 +746,16 @@ h3::before {
   flex-shrink: 0;
 }
 
-.edu-percent {
-  font-size: 1.6rem;
-  font-weight: 800;
-  color: var(--accent-light);
-  letter-spacing: -0.5px;
-}
-
 .edu-year {
-  color: var(--muted);
-  font-size: 0.85rem;
-  margin-top: 0.2rem;
-  font-weight: 500;
+  color: var(--accent-light);
+  background: var(--accent-dim);
+  border: 1px solid rgba(59, 130, 246, 0.25);
+  padding: 0.45rem 1rem;
+  border-radius: var(--radius-full);
+  font-size: 0.92rem;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  white-space: nowrap;
 }
 
 /* ── CERTIFICATIONS ── */
@@ -1136,11 +1134,12 @@ footer {
   .edu-right {
     text-align: left;
     width: 100%;
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
     border-top: 1px solid rgba(30, 58, 95, 0.4);
     padding-top: 0.75rem;
+  }
+
+  .edu-year {
+    display: inline-block;
   }
 
   .cert-card {
